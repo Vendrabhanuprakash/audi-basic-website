@@ -1,14 +1,11 @@
-# audi-basic-website
- basic HTML webpage showcasing information about Audi
+# Audi Drive Journal
 
-## Description
-A basic webpage created using HTML to showcase information about the Audi brand. This project serves as a simple introduction to web development.
+An independent Audi enthusiast website by Vendra Bhanu Prakash. Explore the A8, Q8, and R8, compare any two models, and read about their design and engineering.
 
-## Usage
-To view the webpage, download the repository and open `audi.html` in any web browser.
+[Open Audi Drive Journal](https://vendrabhanuprakash.github.io/audi-basic-website/)
 
-## Technologies Used
-- HTML
+## Run locally
 
-## Author
-[Vendra Bhanu Prakash]
+Open `index.html` in your browser. The site uses HTML, CSS, and JavaScript, with images and fonts bundled in the repository.
+
+Test-drive requests go through the official Audi India website. The vehicle illustrations are for editorial use.
